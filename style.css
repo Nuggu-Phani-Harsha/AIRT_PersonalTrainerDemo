@@ -779,8 +779,8 @@ body {
 .logo-mark {
   display: grid;
   place-items: center;
-  width: 28px;
-  height: 28px;
+  width: 40px;
+  height: 40px;
   border-radius: 8px;
   background: var(--amber);
   color: #11150c;
