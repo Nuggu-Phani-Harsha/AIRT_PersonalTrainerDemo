@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Train with an AI personal trainer that analyzes your form, counts reps, and gives real-time feedback."
+    />
+    <meta name="theme-color" content="#090b09" />
+    <title>AI Personal Trainer — Real-time form coaching</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&family=Instrument+Serif:ital,wght@0,400;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="grid-overlay" aria-hidden="true"></div>
+
+    <nav class="nav">
+      <div class="nav-logo">
+        <span class="logo-mark" aria-hidden="true">A</span>
+        <span>AI Personal Trainer</span>
+      </div>
+      <div class="nav-links">
+        <a href="#visuals">Gallery</a>
+        <a href="#demo">Demo</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          <span>REAL-TIME COACHING · BUILT AROUND YOU</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line-one">TRAIN WITH CONFIDENCE</span>
+          <span class="line-two">Every rep,<br /><em>in focus.</em></span>
+        </h1>
+
+        <p class="hero-sub">
+          Your AI training partner sees the details you miss. Get instant form
+          feedback, count every rep, and make every movement count.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#demo" class="btn-primary" id="cta-button">
+            <span>Explore the demo</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path
+                d="M3 8H13M13 8L9 4M13 8L9 12"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+          <a href="#visuals" class="btn-ghost">EXPLORE THE GALLERY ↓</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" role="img" aria-label="AI pose analysis preview showing a squat with real-time alignment feedback">
+        <div class="preview-topline">
+          <span><span class="dot"></span> FORM ANALYSIS</span>
+          <span class="preview-live">LIVE SESSION</span>
+        </div>
+        <div class="pose-stage" aria-hidden="true">
+          <div class="pose-grid"></div>
+          <span class="pose-coordinate coordinate-top">POSE / 01</span>
+          <span class="pose-coordinate coordinate-bottom">DEPTH &nbsp; 84°</span>
+          <svg class="pose-figure" viewBox="0 0 360 390" fill="none">
+            <path class="pose-guide" d="M180 55V340M72 230H288" />
+            <path class="pose-limb" d="M180 103L142 145L116 207L177 222L225 202L258 236" />
+            <path class="pose-limb" d="M142 145L198 149L225 202" />
+            <path class="pose-limb" d="M177 222L146 284L100 333M177 222L226 279L274 329" />
+            <path class="pose-accent" d="M116 207L177 222L225 202" />
+            <circle class="pose-joint" cx="180" cy="82" r="22" />
+            <circle class="pose-joint" cx="180" cy="103" r="5" />
+            <circle class="pose-joint" cx="142" cy="145" r="5" />
+            <circle class="pose-joint" cx="198" cy="149" r="5" />
+            <circle class="pose-joint" cx="116" cy="207" r="6" />
+            <circle class="pose-joint" cx="177" cy="222" r="6" />
+            <circle class="pose-joint" cx="225" cy="202" r="6" />
+            <circle class="pose-joint" cx="258" cy="236" r="5" />
+            <circle class="pose-joint" cx="146" cy="284" r="5" />
+            <circle class="pose-joint" cx="226" cy="279" r="5" />
+            <circle class="pose-joint" cx="100" cy="333" r="5" />
+            <circle class="pose-joint" cx="274" cy="329" r="5" />
+          </svg>
+          <div class="feedback-card">
+            <span class="feedback-check" aria-hidden="true">✓</span>
+            <span><strong>Great depth</strong><small>Keep your chest up</small></span>
+          </div>
+        </div>
+        <div class="preview-footer">
+          <span>LOWER BODY · SQUAT</span>
+          <span>REP <strong>08</strong> / 12</span>
+        </div>
+      </div>
+
+      <div class="metrics-strip" aria-label="Training performance">
+        <div class="metric">
+          <span class="metric-val">100<span class="unit">ms</span></span>
+          <span class="metric-label">Avg Latency</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric">
+          <span class="metric-val">5<span class="unit">+</span></span>
+          <span class="metric-label">Exercises</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric">
+          <span class="metric-val">95<span class="unit">%</span></span>
+          <span class="metric-label">Form Accuracy</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="visuals" id="visuals">
+      <div class="section-header center-header">
+        <span class="section-tag">// GALLERY</span>
+        <h2 class="section-title">Built for<br /><em>real athletes</em></h2>
+      </div>
+
+      <div class="card-grid">
+        <!-- Card 1 -->
+        <div class="img-card card-tilt-left card-float-1">
+          <div class="card-inner">
+            <div class="card-img-wrap img-placeholder gallery-art" role="img" aria-label="Squat form analysis preview">
+              <span class="card-image-label" aria-hidden="true">SQUAT / KNEE TRACKING</span>
+              <div class="card-scan-line"></div>
+            </div>
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+          </div>
+        </div>
+
+        <!-- Card 2 — tall center -->
+        <div class="img-card card-center card-float-2">
+          <div class="card-inner">
+            <div class="card-img-wrap img-placeholder gallery-art" role="img" aria-label="Deadlift posture feedback">
+              <span class="card-image-label" aria-hidden="true">DEADLIFT / BACK ANGLE</span>
+              <div class="card-scan-line"></div>
+            </div>
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="img-card card-tilt-right card-float-3">
+          <div class="card-inner">
+            <div class="card-img-wrap img-placeholder gallery-art" role="img" aria-label="Lunge movement tracking">
+              <span class="card-image-label" aria-hidden="true">LUNGE / BALANCE</span>
+              <div class="card-scan-line"></div>
+            </div>
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+          </div>
+        </div>
+
+        <div class="img-card card-tilt-right card-float-4">
+          <div class="card-inner">
+            <div class="card-img-wrap img-placeholder gallery-art" role="img" aria-label="Shoulder press alignment">
+              <span class="card-image-label" aria-hidden="true">PRESS / SHOULDER ALIGNMENT</span>
+              <div class="card-scan-line"></div>
+            </div>
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+          </div>
+        </div>
+
+        <div class="img-card card-center card-float-5">
+          <div class="card-inner">
+            <div class="card-img-wrap img-placeholder gallery-art" role="img" aria-label="Plank posture feedback">
+              <span class="card-image-label" aria-hidden="true">PLANK / CORE CONTROL</span>
+              <div class="card-scan-line"></div>
+            </div>
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+          </div>
+        </div>
+
+        <div class="img-card card-tilt-left card-float-6">
+          <div class="card-inner">
+            <div class="card-img-wrap img-placeholder gallery-art" role="img" aria-label="Lateral movement tracking">
+              <span class="card-image-label" aria-hidden="true">MOVEMENT / RANGE OF MOTION</span>
+              <div class="card-scan-line"></div>
+            </div>
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo" id="demo">
+      <div class="section-header center-header">
+        <span class="section-tag">// DEMO</span>
+        <h2 class="section-title">See it in<br /><em>action</em></h2>
+        <p class="section-desc">
+          Watch the AI detect and correct form errors in real-time. No hardware
+          required — just your phone or webcam.
+        </p>
+      </div>
+
+      <div class="video-wrapper" id="demo-video">
+        <div class="video-glow"></div>
+        <div class="video-container">
+          <div class="video-corner tl"></div>
+          <div class="video-corner tr"></div>
+          <div class="video-corner bl"></div>
+          <div class="video-corner br"></div>
+          <div class="video-status" aria-hidden="true">
+            <span class="dot pulse-dot"></span>
+            <span>DEMO REEL</span>
+          </div>
+          <div class="video-fallback" role="status">
+            <span class="fallback-icon" aria-hidden="true">▶</span>
+            <p class="fallback-title">Your next rep,<br /><em>with a second set of eyes.</em></p>
+            <p class="fallback-copy">Add your demo clip at <code>videos/video.mp4</code> to bring this preview to life.</p>
+          </div>
+          <video src="videos/video.mp4" controls playsinline aria-label="AI personal trainer demo video"></video>
+        </div>
+      </div>
+
+      <!-- feature callouts below video -->
+      <div class="feature-row">
+        <div class="feature">
+          <span class="feature-icon">⬡</span>
+          <strong>Pose Detection</strong>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">⬡</span>
+          <strong>Audio Feedback</strong>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">⬡</span>
+          <strong>Rep Counter</strong>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">⬡</span>
+          <strong>Works in Real-time</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <span class="section-tag">// LET'S CONNECT</span>
+        <h2 class="contact-title">
+          Built by a human.<br /><em>Backed by data.</em>
+        </h2>
+        <p class="contact-desc">
+          Open to opportunities in ML engineering, computer vision, and AI
+          product roles.
+        </p>
+
+        <div class="social-grid">
+          <!-- LinkedIn -->
+          <a
+            href="https://www.linkedin.com/in/nuggu-phani-harsha/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="LinkedIn"
+          >
+            <span class="social-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                width="22"
+                height="22"
+              >
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+            </span>
+            <span class="social-label">LinkedIn</span>
+          </a>
+
+          <!-- GitHub -->
+          <a
+            href="https://github.com/Nuggu-Phani-Harsha"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn"
+            aria-label="GitHub"
+          >
+            <span class="social-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                width="22"
+                height="22"
+              >
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                />
+              </svg>
+            </span>
+            <span class="social-label">GitHub</span>
+          </a>
+      </div>
+
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>© 2026 AI Personal Trainer — Real-time AI Personal Trainer</span>
+      </footer>
+    </section>
+    <script>
+      const demoVideo = document.querySelector(".video-container video");
+      const videoContainer = document.querySelector(".video-container");
+
+      demoVideo.addEventListener("error", () => {
+        videoContainer.classList.add("has-no-video");
+      });
+
+      if (demoVideo.error) {
+        videoContainer.classList.add("has-no-video");
+      }
+    </script>
+  </body>
+</html>
